@@ -1,0 +1,29 @@
+    # Dependencies
+node_modules/
+vendor/
+
+# Environment and sensitive keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pub
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.code-workspace
+
+# Build & temporary files
+.next/
+dist/
+build/
+*.log
+*.zip
+*.tar.gz
+
+# OS generated files
+.DS_Store
+Thumbs.db
